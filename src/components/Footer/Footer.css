@@ -1,0 +1,79 @@
+.main-footer {
+  background-color: #0f172a;
+  color: #f8fafc;
+  padding-top: 3rem;
+  margin-top: auto;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem 2rem;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+}
+
+.company-info h3,
+.team-section h3 {
+  color: #38bdf8;
+  margin-top: 0;
+}
+
+.company-address {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.team-card {
+  background-color: #1e293b;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #334155;
+}
+
+.team-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 0.5rem;
+}
+
+.team-card h4 {
+  margin: 0.25rem 0;
+  font-size: 1rem;
+}
+
+.team-role {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  margin: 0.25rem 0 0.5rem;
+}
+
+.team-email {
+  color: #38bdf8;
+  font-size: 0.8rem;
+  text-decoration: none;
+}
+
+.footer-bottom {
+  background-color: #020617;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+}
