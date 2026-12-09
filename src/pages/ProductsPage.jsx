@@ -1,5 +1,11 @@
 import { ItemListContainer } from '../components/ItemListContainer/ItemListContainer';
+import { SeedProductsButton } from '../components/SeedProductsButton';
 
 export const ProductsPage = () => {
-  return <ItemListContainer greeting="Todos los Productos" />;
+  return (
+    <>
+      <SeedProductsButton />
+      <ItemListContainer greeting="Todos los Productos" />
+    </>
+  );
 };
