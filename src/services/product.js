@@ -8,7 +8,7 @@ import {
   where,
 } from "firebase/firestore";
 import { db } from "../firebase/config";
-import { validateProduct } from "../../utils/validateProduct";
+import { validateProduct } from "../utils/validateProduct";
 
 const productsRef = collection(db, "productos");
 
