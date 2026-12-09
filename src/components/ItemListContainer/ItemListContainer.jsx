@@ -1,4 +1,6 @@
 import { useEffect, useState } from 'react';
+import { collection, getDocs } from 'firebase/firestore';
+import { db } from '../../firebase/config';
 import { Item } from '../Item/Item';
 import './ItemListContainer.css';
 
@@ -13,15 +15,17 @@ export const ItemListContainer = ({ greeting }) => {
         setLoading(true);
         setError(null);
 
-        const response = await fetch('/productos.json');
-        if (!response.ok) {
-          throw new Error('No se pudo cargar el catálogo de productos.');
-        }
+        const productsRef = collection(db, 'productos');
+        const snapshot = await getDocs(productsRef);
 
-        const data = await response.json();
+        const data = snapshot.docs.map((docSnap) => ({
+          id: docSnap.id,
+          ...docSnap.data(),
+        }));
+
         setProducts(data);
       } catch (err) {
-        setError(err.message);
+        setError(err.message || 'No se pudo cargar el catálogo de productos.');
       } finally {
         setLoading(false);
       }
