@@ -27,6 +27,9 @@ function App() {
               <Route path="/carrito" element={<CartPage />} />
             </Route>
 
+            {/* Atajo para que /login lleve a /admin/login */}
+            <Route path="/login" element={<Navigate to="/admin/login" replace />} />
+
             {/* Rutas de administración */}
             <Route path="/admin" element={<AdminLayout />}>
               <Route path="login" element={<Login />} />
