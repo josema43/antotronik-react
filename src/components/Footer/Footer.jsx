@@ -4,22 +4,22 @@ import './Footer.css';
 const teamMembers = [
   {
     id: 1,
-    name: 'Ana García',
-    role: 'Frontend Developer',
-    email: 'ana@antotronik.com',
+    name: 'Antonella Montenegro',
+    role: 'CEO',
+    email: 'anto@antotronik.com',
     avatar: 'https://i.pravatar.cc/150?img=1'
   },
   {
     id: 2,
     name: 'Carlos Ruiz',
-    role: 'Backend Developer',
+    role: 'Sub CEO',
     email: 'carlos@antotronik.com',
     avatar: 'https://i.pravatar.cc/150?img=3'
   },
   {
     id: 3,
     name: 'Lucía Méndez',
-    role: 'UX/UI Designer',
+    role: 'Secretaria',
     email: 'lucia@antotronik.com',
     avatar: 'https://i.pravatar.cc/150?img=5'
   }
